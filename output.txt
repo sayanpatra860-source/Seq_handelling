@@ -1,0 +1,7 @@
+Header : >DD151806.1 Screening method for Insulin-sensitizing agent
+Length : 690
+A : 139
+T : 134
+G : 200
+C : 217
+GC content (%) : 60.43478260869565
